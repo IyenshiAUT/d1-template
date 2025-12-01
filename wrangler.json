@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "d1-template",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "1641a7bd-84cb-4332-a295-b1b4d837eeb7",
+      "database_name": "db_mimh_project_feedback"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
